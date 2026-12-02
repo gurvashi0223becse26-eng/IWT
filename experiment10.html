@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Connect - Accessible Version</title>
+  <style>
+    body { font-family: Verdana, sans-serif; font-size: 1.05em; line-height: 1.6;
+           color: #101010; background: #ffffff; margin: 0; }
+    header, footer { background: #0a4d4d; color: #ffffff; padding: 14px 26px; }
+    nav { padding: 10px 26px; background: #e6f2f0; }
+    nav a { color: #0a3d3d; font-weight: bold; margin-right: 18px; }
+    main { max-width: 800px; margin: 20px auto; padding: 0 16px; }
+    .jump { position: absolute; left: -9999px; background: #ffe680; color: #000;
+            padding: 8px 14px; }
+    .jump:focus { left: 10px; top: 10px; }
+    a:focus, button:focus, input:focus, select:focus, textarea:focus {
+      outline: 3px solid #d45500; outline-offset: 2px; }
+    label { display: block; margin-top: 12px; font-weight: bold; }
+    input, select, textarea { width: 100%; padding: 8px; box-sizing: border-box; }
+    input[type="radio"] { width: auto; margin-right: 4px; }
+    .inline { display: inline; font-weight: normal; margin-right: 14px; }
+    .help { font-size: 0.9em; color: #2b2b2b; }
+    .warn { background: #fde7e7; border-left: 6px solid #a30000; padding: 8px 12px; }
+    button { background: #0a5d2a; color: #ffffff; border: none; padding: 10px 22px;
+             font-size: 1em; margin-top: 14px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <a class="jump" href="#content">Skip to the main content</a>
+ 
+  <header>
+    <h1>Campus Connect</h1>
+  </header>
+ 
+  <nav aria-label="Primary">
+    <a href="#content" aria-current="page">Home</a>
+    <a href="#library">Library</a>
+    <a href="#feedback">Feedback</a>
+  </nav>
+ 
+  <main id="content">
+    <section aria-labelledby="library">
+      <h2 id="library">Central Library</h2>
+      <img src="library.jpg" width="380"
+           alt="Students reading books at long tables in the university library">
+      <p>
+        The library is open from 8 AM to 8 PM.
+        <a href="timings.pdf">View detailed library timings (PDF)</a>
+      </p>
+      <!-- Decorative picture: empty alt text so screen readers skip it -->
+      <img src="line.png" alt="" width="160">
+    </section>
+ 
+    <section aria-labelledby="fb-title">
+      <h2 id="fb-title">Share Your Feedback</h2>
+      <p class="help">Fields marked with * are required.</p>
+ 
+      <form id="feedback" action="#" method="post">
+        <fieldset>
+          <legend>About You</legend>
+ 
+          <label for="nm">Name *</label>
+          <input type="text" id="nm" name="nm" required aria-required="true" autocomplete="name">
+ 
+          <label for="em">E-mail *</label>
+          <input type="email" id="em" name="em" required aria-required="true"
+                 aria-describedby="em-help" autocomplete="email">
+          <span id="em-help" class="help">Example: name@example.com</span>
+        </fieldset>
+ 
+        <fieldset>
+          <legend>How would you rate the library?</legend>
+          <input type="radio" id="r1" name="rate" value="Good" checked>
+          <label for="r1" class="inline">Good</label>
+          <input type="radio" id="r2" name="rate" value="Average">
+          <label for="r2" class="inline">Average</label>
+          <input type="radio" id="r3" name="rate" value="Poor">
+          <label for="r3" class="inline">Poor</label>
+        </fieldset>
+ 
+        <label for="area">Area *</label>
+        <select id="area" name="area" required aria-required="true">
+          <option value="">Choose one</option>
+          <option>Books</option>
+          <option>Seating</option>
+          <option>Computers</option>
+        </select>
+ 
+        <label for="cm">Comments *</label>
+        <textarea id="cm" name="cm" rows="4" required aria-required="true"
+                  aria-describedby="cm-help"></textarea>
+        <span id="cm-help" class="help">Please write at least 10 characters.</span>
+ 
+        <p role="alert" class="warn">Please complete all required fields before submitting.</p>
+ 
+        <button type="submit">Submit Feedback</button>
+      </form>
+    </section>
+  </main>
+ 
+  <footer>
+    <p>&copy; 2026 Chitkara University | Gurvashi (2610990223)</p>
+  </footer>
+</body>
+</html>

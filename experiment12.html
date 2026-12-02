@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile - Gurvashi</title>
+ 
+  <style>
+    /* 1. Element selector */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eef2f7;
+      margin: 20px;
+    }
+ 
+    /* 2. Grouping selector */
+    h1, h2 {
+      color: #1b3a57;
+    }
+ 
+    h1 {
+      text-align: center;
+    }
+ 
+    /* 3. Class selector */
+    .profile {
+      background-color: #ffffff;
+      border: 2px solid #1b3a57;
+      padding: 20px;
+      color: #333333;            /* inherited by the child elements */
+      font-size: 17px;
+    }
+ 
+    /* 4. ID selector */
+    #student-name {
+      color: #b03a00;
+      text-align: center;
+    }
+ 
+    /* 5. Attribute selector */
+    input[type="text"] {
+      background-color: #fff8dc;
+      border: 1px solid #b03a00;
+      padding: 6px;
+    }
+ 
+    a[target="_blank"] {
+      color: #006400;
+      font-weight: bold;
+    }
+ 
+    /* 6. Combined selectors */
+    .profile p {                 /* descendant selector */
+      line-height: 1.6;
+    }
+ 
+    .skills > li {               /* child selector */
+      list-style-type: square;
+    }
+ 
+    h2 + p {                     /* adjacent sibling selector */
+      font-style: italic;
+    }
+ 
+    /* 7. Specificity: three rules compete for the same span */
+    span {                       /* specificity 0-0-1 */
+      color: blue;
+    }
+ 
+    .tag {                       /* specificity 0-1-0 */
+      color: green;
+    }
+ 
+    #main-tag {                  /* specificity 1-0-0 (wins) */
+      color: purple;
+    }
+ 
+    /* 8. Inheritance: no color is set on the paragraph or span below */
+    .inherit-box {
+      color: #8b0000;
+      font-family: "Times New Roman", serif;
+    }
+  </style>
+</head>
+ 
+<body>
+  <header>
+    <h1>Student Profile</h1>
+  </header>
+ 
+  <main>
+    <section class="profile">
+      <h2 id="student-name">Gurvashi</h2>
+ 
+      <p><strong>Roll Number:</strong> 2610990223</p>
+      <p><strong>Course:</strong> B.E. Computer Science &amp; Engineering</p>
+      <p><strong>University:</strong> Chitkara University</p>
+ 
+      <h2>Skills</h2>
+      <p>Skills learned in the first semester:</p>
+      <ul class="skills">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>C Programming</li>
+      </ul>
+ 
+      <h2>Contact</h2>
+      <label for="nm">Name:</label>
+      <input type="text" id="nm" value="Gurvashi" readonly>
+      <p>
+        Visit the
+        <a href="https://www.chitkara.edu.in" target="_blank">university website</a>.
+      </p>
+ 
+      <h2>Specificity</h2>
+      <p>
+        The word
+        <span id="main-tag" class="tag">specificity</span>
+        has an element, a class and an ID rule, so the ID rule wins.
+      </p>
+ 
+      <h2>Inheritance</h2>
+      <div class="inherit-box">
+        <p>This paragraph has no color rule of its own, so it inherits the color and font from its parent.</p>
+        <p>This <em>emphasised text</em> inside it also takes the inherited style.</p>
+      </div>
+    </section>
+  </main>
+ 
+  <footer>
+    <p style="text-align: center;">&copy; 2026 Gurvashi | IWT Practical</p>
+  </footer>
+</body>
+</html>

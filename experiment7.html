@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Student Registration (Validated)</title>
+  <style>
+    /* layout only: fields are placed in three columns */
+    body  { font-family: Arial, sans-serif; margin: 0; padding: 0 24px 16px; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 24px; }
+    .span2{ grid-column: span 2; }
+    .full { grid-column: 1 / -1; }
+    input[type="text"], input[type="email"], input[type="tel"], input[type="password"],
+    input[type="date"], input[type="number"], input[type="url"], select, textarea
+          { width: 92%; padding: 5px; }
+    .hint { color: #555; font-size: 0.85em; }
+    .opt  { white-space: nowrap; margin-right: 6px; }
+  </style>
+</head>
+<body>
+  <h1>New Student Registration</h1>
+  <p>Fields marked * are compulsory. Hover over a field to see its rule.</p>
+ 
+  <form action="#" method="post">
+    <div class="grid">
+      <p>
+        <label for="fn">First Name *</label><br>
+        <input type="text" id="fn" name="firstname" required minlength="2" maxlength="20"
+               pattern="[A-Za-z]+" title="Use letters only (2 to 20 characters)" autofocus>
+        <br><span class="hint">Letters only, 2 to 20 characters</span>
+      </p>
+      <p>
+        <label for="ln">Last Name *</label><br>
+        <input type="text" id="ln" name="lastname" required minlength="2" maxlength="20"
+               pattern="[A-Za-z]+" title="Use letters only (2 to 20 characters)">
+        <br><span class="hint">Letters only, 2 to 20 characters</span>
+      </p>
+      <p>
+        <label for="roll">University Roll Number *</label><br>
+        <input type="text" id="roll" name="roll" required pattern="[0-9]{10}"
+               title="Roll number must have exactly 10 digits" placeholder="2610990223">
+        <br><span class="hint">Exactly 10 digits</span>
+      </p>
+      <p>
+        <label for="mail">College E-mail *</label><br>
+        <input type="email" id="mail" name="email" required placeholder="name@college.edu">
+        <br><span class="hint">Must be a valid e-mail address</span>
+      </p>
+      <p>
+        <label for="mob">Mobile Number *</label><br>
+        <input type="tel" id="mob" name="mobile" required pattern="[6-9][0-9]{9}"
+               title="Enter a 10-digit number starting with 6, 7, 8 or 9">
+        <br><span class="hint">10 digits, starts with 6, 7, 8 or 9</span>
+      </p>
+      <p>
+        <label for="pw">Password * (minimum 8 characters, at least one digit)</label><br>
+        <input type="password" id="pw" name="password" required minlength="8" maxlength="20"
+               pattern="(?=.*[0-9]).{8,}" title="Use at least 8 characters including one digit">
+      </p>
+      <p>
+        <label for="birth">Date of Birth *</label><br>
+        <input type="date" id="birth" name="birth" required min="1998-01-01" max="2010-12-31">
+        <br><span class="hint">Between 1998 and 2010</span>
+      </p>
+      <p>
+        <label for="sem">Semester *</label><br>
+        <input type="number" id="sem" name="semester" required min="1" max="8" value="1">
+        <br><span class="hint">A number from 1 to 8</span>
+      </p>
+      <p>
+        <label for="cgpa">Previous Class Percentage *</label><br>
+        <input type="number" id="cgpa" name="percent" required min="40" max="100" step="0.01">
+        <br><span class="hint">Between 40 and 100</span>
+      </p>
+      <p>
+        <label for="site">Portfolio Link (optional)</label><br>
+        <input type="url" id="site" name="site" placeholder="https://example.com">
+      </p>
+      <p>
+        Gender *<br>
+        <span class="opt"><input type="radio" id="g1" name="gender" value="Female" required> <label for="g1">Female</label></span>
+        <span class="opt"><input type="radio" id="g2" name="gender" value="Male"> <label for="g2">Male</label></span>
+        <span class="opt"><input type="radio" id="g3" name="gender" value="Other"> <label for="g3">Prefer not to say</label></span>
+      </p>
+      <p>
+        <label for="branch">Branch *</label><br>
+        <select id="branch" name="branch" required>
+          <option value="">Choose branch</option>
+          <option>Computer Science &amp; Engineering</option>
+          <option>Electronics &amp; Communication</option>
+          <option>Mechanical Engineering</option>
+        </select>
+      </p>
+      <p class="span2">
+        <label for="note">About yourself (10 to 150 characters) *</label><br>
+        <textarea id="note" name="note" rows="3" cols="45" required minlength="10" maxlength="150"
+                  style="width:96%"></textarea>
+      </p>
+      <p>
+        <input type="checkbox" id="ok" name="ok" required>
+        <label for="ok">I agree that the information provided is correct *</label>
+      </p>
+    </div>
+ 
+    <p>
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </p>
+  </form>
+</body>
+</html>
+Output:

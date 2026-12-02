@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Cards | Box Model</title>
+  <style>
+    * { margin: 0; padding: 0; }                 /* reset default spacing */
+    body { font-family: Arial, sans-serif; background: #eef2f7; padding: 24px; }
+    h1   { margin-bottom: 6px; color: #1b3a57; }
+    h2   { margin: 22px 0 10px; color: #1b3a57; font-size: 1.1rem; }
+ 
+    .cards { display: flex; gap: 20px; }
+ 
+    .card {
+      box-sizing: border-box;                    /* width includes padding and border */
+      width: 270px;
+      height: 330px;
+      padding: 14px;                             /* space inside the border */
+      margin: 0 0 10px 0;                        /* space outside the border */
+      border: 2px solid #1b3a57;
+      border-radius: 10px;
+      background-color: #ffffff;
+    }
+    .card .pic {
+      height: 120px;
+      margin-bottom: 12px;
+      border-radius: 6px;
+      color: #fff; font-size: 2.4rem; font-weight: bold;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .p1 { background: linear-gradient(135deg, #2b5f8a, #6fb1e8); }
+    .p2 { background: linear-gradient(135deg, #b03a00, #ffb347); }
+    .p3 { background: linear-gradient(135deg, #2e7d4f, #8fd19e); }
+    .card h3    { margin-bottom: 6px; }
+    .card p     { font-size: 0.9rem; color: #444; line-height: 1.4; margin-bottom: 10px; }
+    .price      { display: inline-block; padding: 4px 10px; background: #fff1d6;
+                  border: 1px solid #f29f05; font-weight: bold; }
+    .card a     { display: block; margin-top: 12px; padding: 8px; text-align: center;
+                  background: #1b3a57; color: #fff; text-decoration: none; border-radius: 5px; }
+ 
+    /* box-sizing comparison */
+    .demo   { display: flex; gap: 30px; }
+    .box    { width: 200px; height: 70px; padding: 20px; border: 6px solid #b03a00;
+              background: #ffe3d6; font-size: 0.9rem; }
+    .content-box { box-sizing: content-box; }    /* total width = 200 + 40 + 12 = 252px */
+    .border-box  { box-sizing: border-box; }     /* total width = 200px */
+  </style>
+</head>
+<body>
+  <h1>Our Services</h1>
+  <p>Product and service cards built with the CSS box model.</p>
+ 
+  <h2>Product / Service Cards</h2>
+  <div class="cards">
+    <div class="card">
+      <div class="pic p1">W</div>
+      <h3>Web Design</h3>
+      <p>Clean, responsive pages built with HTML5, CSS3 and Bootstrap.</p>
+      <span class="price">Rs. 4,999</span>
+      <a href="#">Order Now</a>
+    </div>
+    <div class="card">
+      <div class="pic p2">A</div>
+      <h3>App Prototype</h3>
+      <p>Clickable screens that show how your idea will look and work.</p>
+      <span class="price">Rs. 7,499</span>
+      <a href="#">Order Now</a>
+    </div>
+    <div class="card">
+      <div class="pic p3">S</div>
+      <h3>SEO Audit</h3>
+      <p>Check titles, meta tags and speed to help the site rank better.</p>
+      <span class="price">Rs. 2,999</span>
+      <a href="#">Order Now</a>
+    </div>
+  </div>
+ 
+  <h2>box-sizing: content-box vs border-box</h2>
+  <div class="demo">
+    <div class="box content-box">content-box: renders 252px wide</div>
+    <div class="box border-box">border-box: renders 200px wide</div>
+  </div>
+</body>
+</html>

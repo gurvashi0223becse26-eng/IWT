@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Connect Portal</title>
+  <style>
+    body { font-family: Verdana, sans-serif; margin: 0; background: #f2f7f6; color: #1f2d2b; }
+    header { background: #0b6e6e; color: #fff; padding: 18px 28px; }
+    nav { background: #084f4f; padding: 0 20px; }
+    nav a { display: inline-block; color: #fff; padding: 12px 16px; text-decoration: none; }
+    nav a:hover { background: #f29f05; color: #1f2d2b; }
+    main { max-width: 820px; margin: 22px auto; padding: 0 16px; }
+    section { background: #fff; border: 1px solid #cfe0dd; border-radius: 8px;
+              padding: 18px 22px; margin-bottom: 22px; }
+    h2 { color: #0b6e6e; margin-top: 0; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #cfe0dd; padding: 8px; text-align: left; }
+    th { background: #e3f1ef; }
+    label { display: block; margin: 12px 0 4px; font-weight: bold; }
+    input, select, textarea { width: 100%; padding: 8px; box-sizing: border-box; }
+    .note { font-size: 0.85em; color: #4d5f5c; }
+    button { border: none; border-radius: 5px; padding: 10px 22px; margin-top: 14px;
+             color: #fff; font-size: 1em; cursor: pointer; }
+    .send { background: #0b6e6e; }
+    .clear { background: #7a8584; }
+    .msg { padding: 10px 14px; margin: 12px 0; border-radius: 5px; }
+    .msg-info { background: #e1f0fb; border-left: 6px solid #1f7ac4; }
+    .msg-alert { background: #fff1d6; border-left: 6px solid #f29f05; }
+    .msg-ok { background: #def3e3; border-left: 6px solid #2e8b4a; display: none; }
+    #sent:target { display: block; }
+    footer { text-align: center; padding: 16px; font-size: 0.9em; color: #4d5f5c; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Campus Connect</h1>
+    <p>Student Portal | Gurvashi - Roll No. 2610990223</p>
+  </header>
+ 
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#timetable">Timetable</a>
+    <a href="#helpdesk">Help Desk</a>
+  </nav>
+ 
+  <main>
+    <section id="home">
+      <h2>Welcome, Gurvashi</h2>
+      <p>Check your timetable and contact the help desk from one place.</p>
+      <div class="msg msg-info">Info: Lab records must be submitted every week.</div>
+      <div class="msg msg-alert">Reminder: CAT 1 begins next month. Prepare in advance.</div>
+    </section>
+ 
+    <section id="timetable">
+      <h2>This Week's Timetable</h2>
+      <table>
+        <tr><th>Day</th><th>Subject</th><th>Time</th></tr>
+        <tr><td>Monday</td><td>Introduction to Web Technologies</td><td>9:00 AM</td></tr>
+        <tr><td>Wednesday</td><td>Web Technologies Lab</td><td>11:00 AM</td></tr>
+        <tr><td>Friday</td><td>Programming Lab</td><td>2:00 PM</td></tr>
+      </table>
+    </section>
+ 
+    <section id="helpdesk">
+      <h2>Help Desk</h2>
+      <div id="sent" class="msg msg-ok">Done! Your query has been sent. We will reply soon.</div>
+ 
+      <form action="#sent" method="get">
+        <label for="who">Your Name *</label>
+        <input type="text" id="who" name="who" required placeholder="Enter your name">
+ 
+        <label for="mail">E-mail *</label>
+        <input type="email" id="mail" name="mail" required placeholder="name@example.com">
+        <span class="note">We will reply on this e-mail address.</span>
+ 
+        <label for="cat">Query Type</label>
+        <select id="cat" name="cat">
+          <option>Timetable</option>
+          <option>Lab Access</option>
+          <option>Other</option>
+        </select>
+ 
+        <label for="txt">Your Query *</label>
+        <textarea id="txt" name="txt" rows="4" required minlength="10"></textarea>
+        <span class="note">Please write at least 10 characters.</span><br>
+ 
+        <button type="submit" class="send">Send Query</button>
+        <button type="reset" class="clear">Clear</button>
+      </form>
+    </section>
+  </main>
+ 
+  <footer>&copy; 2026 Chitkara University | Campus Connect</footer>
+</body>
+</html>

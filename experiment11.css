@@ -1,0 +1,41 @@
+style.css
+/* External CSS */
+ 
+body {
+  font-family: Verdana, Geneva, sans-serif;
+  background-color: #f5f7fa;
+  color: #222222;
+  line-height: 1.6;
+  margin: 20px;
+}
+ 
+header {
+  background-color: #dbe9f6;
+  padding: 10px 20px;
+  text-align: center;
+}
+ 
+.external {
+  color: #006400;
+  font-family: "Courier New", monospace;
+  font-size: 17px;
+  background-color: #e8f5e9;
+  padding: 8px;
+}
+ 
+.fancy {
+  font-family: Georgia, serif;
+  font-size: 1.2rem;
+  font-style: italic;
+  text-transform: capitalize;
+  text-align: justify;
+  letter-spacing: 1px;
+}
+ 
+.footer-text {
+  text-align: center;
+  font-size: 0.85em;
+  color: gray;
+  border-top: 1px solid gray;
+  padding-top: 8px;
+}

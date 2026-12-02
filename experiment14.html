@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Cafe | Food Menu</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; background: #fff8ef; color: #2d2a26; }
+ 
+    /* top bar: logo on the left, links on the right */
+    .top  { display: flex; justify-content: space-between; align-items: center;
+            padding: 14px 24px; background: #b03a00; color: #fff; }
+    .top ul { display: flex; gap: 18px; list-style: none; }
+    .top a  { color: #fff; text-decoration: none; }
+ 
+    /* banner: row direction, content centred */
+    .banner { display: flex; flex-direction: row; align-items: center;
+              gap: 20px; padding: 20px 24px; background: #ffe3b3; }
+    .banner .badge { flex: 0 0 90px; height: 90px; border-radius: 50%;
+                     background: #b03a00; color: #fff; font-weight: bold;
+                     display: flex; align-items: center; justify-content: center; }
+    .banner div.text { flex: 1; }
+ 
+    /* category buttons wrap on small screens */
+    .tabs { display: flex; flex-wrap: wrap; gap: 10px; padding: 16px 24px 0; }
+    .tabs span { padding: 6px 16px; border: 1px solid #b03a00; border-radius: 20px; }
+    .tabs .on  { background: #b03a00; color: #fff; }
+ 
+    /* menu cards: grow, shrink and wrap */
+    .menu { display: flex; flex-wrap: wrap; gap: 18px; padding: 18px 24px 24px; }
+    .item { flex: 1 1 240px; display: flex; flex-direction: column;
+            background: #fff; border: 1px solid #ecd9bf; border-radius: 8px; overflow: hidden; }
+    .photo{ height: 90px; color: #fff; font-size: 2rem; font-weight: bold;
+            display: flex; align-items: center; justify-content: center; }
+    .f1 { background: linear-gradient(135deg, #e63946, #ff9f68); }
+    .f2 { background: linear-gradient(135deg, #f4a300, #ffd166); }
+    .f3 { background: linear-gradient(135deg, #2a9d8f, #8bd3c7); }
+    .f4 { background: linear-gradient(135deg, #7b2cbf, #c77dff); }
+    .f5 { background: linear-gradient(135deg, #8d5524, #d9a066); }
+    .f6 { background: linear-gradient(135deg, #1d7fb8, #7cc6f0); }
+    .info { flex: 1; display: flex; flex-direction: column; padding: 12px; }
+    .info p { flex: 1; font-size: 0.9rem; color: #555; margin: 4px 0 10px; }
+    .row  { display: flex; justify-content: space-between; align-items: center; }
+    .row b{ color: #b03a00; }
+    .row a{ padding: 5px 12px; background: #b03a00; color: #fff; text-decoration: none; border-radius: 4px; }
+ 
+    footer { text-align: center; padding: 12px; background: #2d2a26; color: #fff; }
+  </style>
+</head>
+<body>
+  <div class="top">
+    <h1>Campus Cafe</h1>
+    <ul>
+      <li><a href="#">Menu</a></li>
+      <li><a href="#">Offers</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </div>
+ 
+  <div class="banner">
+    <div class="badge">20% OFF</div>
+    <div class="text">
+      <h2>Student Special</h2>
+      <p>Show your ID card and get 20% off on every combo meal.</p>
+    </div>
+  </div>
+ 
+  <div class="tabs">
+    <span class="on">All</span><span>Snacks</span><span>Main Course</span>
+    <span>Desserts</span><span>Drinks</span>
+  </div>
+ 
+  <main class="menu">
+    <section class="item">
+      <div class="photo f1">P</div>
+      <div class="info"><h3>Paneer Pizza</h3><p>Thin crust with paneer, onion and capsicum.</p>
+        <div class="row"><b>Rs. 149</b><a href="#">Add</a></div></div>
+    </section>
+    <section class="item">
+      <div class="photo f2">B</div>
+      <div class="info"><h3>Veg Burger</h3><p>Crispy patty, lettuce and house sauce.</p>
+        <div class="row"><b>Rs. 89</b><a href="#">Add</a></div></div>
+    </section>
+    <section class="item">
+      <div class="photo f3">S</div>
+      <div class="info"><h3>Pasta Salad</h3><p>Fresh vegetables tossed with olive oil.</p>
+        <div class="row"><b>Rs. 119</b><a href="#">Add</a></div></div>
+    </section>
+    <section class="item">
+      <div class="photo f4">C</div>
+      <div class="info"><h3>Choco Cake</h3><p>Soft chocolate sponge with a creamy centre.</p>
+        <div class="row"><b>Rs. 79</b><a href="#">Add</a></div></div>
+    </section>
+    <section class="item">
+      <div class="photo f5">T</div>
+      <div class="info"><h3>Masala Tea</h3><p>Hot tea brewed with ginger and cardamom.</p>
+        <div class="row"><b>Rs. 25</b><a href="#">Add</a></div></div>
+    </section>
+    <section class="item">
+      <div class="photo f6">M</div>
+      <div class="info"><h3>Mango Shake</h3><p>Thick shake made from fresh mango pulp.</p>
+        <div class="row"><b>Rs. 59</b><a href="#">Add</a></div></div>
+    </section>
+  </main>
+ 
+  <footer>&copy; 2026 Campus Cafe | Chitkara University</footer>
+</body>
+</html>
