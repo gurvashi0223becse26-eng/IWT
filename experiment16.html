@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pseudo-classes and Pseudo-elements</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; }
+    h1 { color: #1b3a57; }
+    h1::before { content: "\2605  "; color: #f29f05; }
+    h1::after { content: ""; display: block; width: 60px; height: 4px; background: #f29f05; }
+
+    a:link { color: #1b3a57; }
+    a:visited { color: #6a1b9a; }
+    a:hover { color: #d35400; }
+    a[target="_blank"]::after { content: " \2197"; }
+
+    li:first-child { font-weight: bold; }
+    li:nth-child(even) { background: #eef2f7; }
+    li:last-child { color: #b03a00; }
+
+    input:focus { border: 2px solid #1b3a57; background: #fff8dc; }
+    input:valid { border-color: green; }
+    input:invalid { border-color: red; }
+    label.req::after { content: " *"; color: red; }
+
+    p.note::first-letter { font-size: 2.2rem; color: #b03a00; }
+    p.note::first-line { font-weight: bold; }
+    ::selection { background: #f29f05; color: #fff; }
+
+    button { padding: 8px 18px; background: #1b3a57; color: #fff; border: 0; }
+    button:hover { background: #d35400; }
+    button:active { transform: scale(0.95); }
+    button:disabled { background: #aaa; }
+  </style>
+</head>
+<body>
+  <h1>Notice Board</h1>
+  <ul>
+    <li>Exam form submission</li>
+    <li>Library book return</li>
+    <li>Workshop on Web Design</li>
+    <li>Last date: 30 December</li>
+  </ul>
+  <p><a href="https://developer.mozilla.org" target="_blank">Read the MDN guide</a></p>
+  <p class="note">Pseudo-elements style a part of an element or insert new content without changing the HTML of the page.</p>
+  <label class="req" for="mail">Email</label>
+  <input type="email" id="mail" required>
+  <button type="button">Subscribe</button>
+  <button type="button" disabled>Closed</button>
+</body>
+</html>

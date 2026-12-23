@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Coding Club website: events, activities and registration">
+  <title>Coding Club | Home</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+<style>
+  html { scroll-behavior: smooth; }
+.hero { background: linear-gradient(135deg, #1b3a57, #7b2cbf); padding: 4rem 1rem; }
+section { scroll-margin-top: 4rem; }
+.card { transition: transform 0.3s; }
+.card:hover { transform: translateY(-6px); }
+</style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-md navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Coding Club</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+              aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#events">Events</a></li>
+          <li class="nav-item"><a class="nav-link" href="#join">Join</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <header class="hero text-white text-center">
+    <h1 class="display-5 fw-bold">Learn. Code. Build.</h1>
+    <p class="lead">A student community for curious programmers</p>
+    <a href="#join" class="btn btn-warning btn-lg">Join the Club</a>
+  </header>
+  <main class="container my-4">
+    <section id="about" class="mb-4">
+      <h2>About</h2>
+      <p>We meet every week to practise programming and build small websites together.</p>
+    </section>
+    <section id="events" class="mb-4">
+      <h2>Upcoming Events</h2>
+      <div class="row g-3">
+        <div class="col-md-4"><article class="card h-100"><div class="card-body">
+          <h3 class="h5">HTML Sprint</h3><p>Build a page in one hour.</p></div></article></div>
+        <div class="col-md-4"><article class="card h-100"><div class="card-body">
+          <h3 class="h5">CSS Challenge</h3><p>Recreate a layout with Flexbox.</p></div></article></div>
+        <div class="col-md-4"><article class="card h-100"><div class="card-body">
+          <h3 class="h5">Git Workshop</h3><p>Publish a site on GitHub Pages.</p></div></article></div>
+      </div>
+    </section>
+    <section id="join">
+      <h2>Join Us</h2>
+      <form class="row g-3">
+        <div class="col-md-6"><label class="form-label" for="nm">Name</label>
+          <input class="form-control" type="text" id="nm" required minlength="3"></div>
+        <div class="col-md-6"><label class="form-label" for="em">Email</label>
+          <input class="form-control" type="email" id="em" required></div>
+        <div class="col-12"><button class="btn btn-primary" type="submit">Register</button></div>
+      </form>
+    </section>
+  </main>
+  <footer class="bg-dark text-white text-center py-3">&copy; 2026 Coding Club | Gurvashi</footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

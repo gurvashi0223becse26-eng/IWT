@@ -1,0 +1,20 @@
+body { font-family: Arial, sans-serif; text-align: center; background: #101828; color: #fff; padding: 1rem; }
+    h1 { animation: slideIn 1s ease-out; }
+    .cards { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; margin: 30px 0; }
+    .card { width: 200px; padding: 20px; background: #fff; color: #222; border-radius: 10px;
+            transition: transform 0.4s, box-shadow 0.4s; }
+    .card:hover { transform: translateY(-12px) scale(1.05); box-shadow: 0 12px 25px #000; }
+    .icon { width: 90px; height: 90px; margin: auto; border-radius: 12px;
+            background: linear-gradient(135deg, #ff6b6b, #ffd166); transition: transform 0.6s; }
+    .card:hover .icon { transform: rotate(45deg); }
+    button { padding: 12px 28px; border: 0; border-radius: 25px; background: #f29f05; color: #fff;
+             font-size: 1rem; transition: background 0.3s; animation: pulse 1.5s infinite; }
+    button:hover { background: #d35400; }
+    .loader { width: 40px; height: 40px; margin: 30px auto; border: 6px solid #444;
+              border-top-color: #6fb1e8; border-radius: 50%; animation: spin 1s linear infinite; }
+
+    @keyframes slideIn { from { transform: translateX(-100%); opacity: 0; } to { transform: none; opacity: 1; } }
+    @keyframes pulse { 50% { transform: scale(1.1); } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

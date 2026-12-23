@@ -1,0 +1,5 @@
+html { scroll-behavior: smooth; }
+.hero { background: linear-gradient(135deg, #1b3a57, #7b2cbf); padding: 4rem 1rem; }
+section { scroll-margin-top: 4rem; }
+.card { transition: transform 0.3s; }
+.card:hover { transform: translateY(-6px); }
